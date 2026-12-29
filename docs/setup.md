@@ -3,14 +3,14 @@
 Suppose you want the same approval rule in two unrelated projects. Install once at user level. Leave each project's instructions in place.
 
 1. Locate the Codex home directory. Use the value of `CODEX_HOME` if set, otherwise use `~/.codex`. Back up any existing `AGENTS.md` outside your repository. If `AGENTS.override.md` is active, resolve that conflict first.
-2. Inspect the folders in [skills](../skills). Copy each of the 16 folders into the Codex home directory's `skills/` folder. For example, the director file should end up at `~/.codex/skills/nick-fury-director/SKILL.md` with the default home. Stop on a name collision, including a duplicate in `~/.agents/skills`.
+2. Inspect the folders in [skills](../skills). Copy each of the 17 folders into the Codex home directory's `skills/` folder. For example, the director file should end up at `~/.codex/skills/nick-fury-director/SKILL.md` with the default home. Stop on a name collision, including a duplicate in `~/.agents/skills`.
 3. Read [the routing rule](../codex/route.md). Append the entire block, including its comments, to the end of the home `AGENTS.md` after a blank line. Create the file if needed. Reconcile conflicting rules first.
 4. Optionally create `avengers-preferences.md` next to that file. Write preferences such as “Use British spelling in my articles. Ask before adding a paid service.” Leave passwords, private client details and access keys out. Local files can still become model context.
 5. Open a fresh Codex session. Ask where a file is defined, then ask to change it. Expect an immediate answer followed by an approval request. Check a second project with its own instructions.
 
 ## Using the installer
 
-The [installer](../scripts/setup.py) performs the copies and appends the rule. Run it from the repository root as your normal user. Preview with `python3 scripts/setup.py install --dry-run`. Expect a destination and 16 skills. Run without `--dry-run` to apply. It leaves Git hooks and private preferences alone.
+The [installer](../scripts/setup.py) performs the copies and appends the rule. Run it from the repository root as your normal user. Preview with `python3 scripts/setup.py install --dry-run`. Expect a destination and 17 skills. Run without `--dry-run` to apply. It leaves Git hooks and private preferences alone.
 
 ## Updates and removal
 

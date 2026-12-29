@@ -26,3 +26,7 @@ After approval, Iron Man builds the gallery. Spider-Man opens it on narrow and w
 If the gallery traps keyboard focus, fix it and repeat the affected tests and reviews. Even a passing review leaves publication up to the user.
 
 For a small change, keep the plan small. “I’ll correct the year in the footer and check the rendered text. Shall I proceed?” is enough.
+
+## Using one skill instead
+
+The [general agent](../skills/general-agent/SKILL.md) combines the core workflow and five examples in one file. It is a portable entry point for the same 16 roles. A host that cannot delegate must leave independent reviews pending.

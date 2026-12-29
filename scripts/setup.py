@@ -21,7 +21,7 @@ def main():
     args = parser.parse_args()
     install = args.action == "install"
     sources = sorted((ROOT / "skills").glob("*/SKILL.md"))
-    check(len(sources) == 16, ROOT / "skills")
+    check(len(sources) == 17, ROOT / "skills")
     check(not GUIDE.is_symlink(), GUIDE)
     check(not (HOME / "skills").is_symlink(), HOME / "skills")
     override = HOME / "AGENTS.override.md"

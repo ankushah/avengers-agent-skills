@@ -4,6 +4,12 @@ Ask Codex to “fix the typo in the footer.” Nick Fury finds the text, propose
 
 Fury coordinates 16 roles. JARVIS keeps the context small. Specialists work independently when a second opinion matters. You can use ordinary language throughout.
 
+## Start with one skill
+
+[Read five worked examples](skills/general-agent/SKILL.md#five-requests-to-try) covering a website and repository audit, writing for teens, a subscription guide for adults, a photo calorie counter and a tool comparison.
+
+For a host that reads Agent Skills, copy the [general-agent folder](skills/general-agent) into its skills directory. Otherwise paste the instructions into a new chat. Ask “Nick Fury, review my homepage for vague claims.” Expect suggestions before edits. Remove the copy to uninstall. The full Codex setup below includes this entry point alongside the 16 roles.
+
 ## Try it
 
 Use a Mac or Linux machine with Git, Python 3.9+ and Codex. Review the [routing rule](codex/route.md) before you enable it. It applies across projects.

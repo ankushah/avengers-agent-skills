@@ -22,7 +22,7 @@ class Setup(unittest.TestCase):
             self.assertEqual(run("install").returncode, 0)
             self.assertNotEqual(run("install").returncode, 0)
             files = list(home.glob("skills/*/SKILL.md"))
-            self.assertEqual(len(files), 16)
+            self.assertEqual(len(files), 17)
             data = files[0].read_bytes()
             files[0].write_text("local edits")
             self.assertNotEqual(run("remove").returncode, 0)
