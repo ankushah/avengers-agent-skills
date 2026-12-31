@@ -28,3 +28,18 @@ GitHub API snapshot on 2026-12-29. None of these repositories was marked archive
 To repeat the search, browse the [Codex skills topic](https://github.com/topics/codex-skills) and run `gh search repos "codex skills" --sort stars --limit 5`. The leading [Composio community collection](https://github.com/composio-community/awesome-codex-skills) had 17,702 stars. A directory helps discovery but adds little to a focused install.
 
 Before adopting a tool, revisit the exact release, verify maintenance, dependencies, permissions, network access and advisories, then inspect the license of each file. Record the source revision and retain required notices. Leave uncertain material out.
+
+## Learning harness
+
+The [architecture proposal](docs/shield-architecture.md) draws on the following sources. They informed design decisions. No third-party runtime or model weights are included.
+
+| Source | Design decision |
+| --- | --- |
+| [Python SQLite interface](https://docs.python.org/3/library/sqlite3.html) and [SQLite deletion behavior](https://www.sqlite.org/pragma.html#pragma_secure_delete) | Bind query parameters, group changes in transactions and distinguish logical deletion from secure erasure. |
+| [Ollama structured outputs](https://docs.ollama.com/capabilities/structured-outputs) | Validate suggestion fields separately from the decision to save. |
+| [Nous Research Hermes memory](https://hermesagent.com/docs/user-guide/features/memory) | Compare a shared session snapshot with topic-based retrieval before passing data to a model. |
+| [LangGraph interrupts](https://docs.langchain.com/oss/python/langgraph/interrupts) | Consider durable checkpoints for future multi-process approvals. |
+| [OpenClaw memory](https://docs.openclaw.ai/concepts/memory) | Evaluate a separate assistant runtime only if broader integrations justify it. |
+| [OpenAI skill evaluations](https://developers.openai.com/blog/eval-skills/) | Test observable behavior on repeatable tasks and hold back unfamiliar examples. |
+
+The pilot results in the proposal are local observations on synthetic inputs, not published vendor scores. The model comparison used [Qwen3-Coder 30B](https://ollama.com/library/qwen3-coder:30b), [Qwen3 4B](https://ollama.com/library/qwen3:4b), [Gemma 3 4B](https://ollama.com/library/gemma3:4b) and [Llama 3.2 3B](https://ollama.com/library/llama3.2:3b). Each model has its own terms.

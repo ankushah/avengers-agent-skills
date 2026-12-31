@@ -1,0 +1,8 @@
+{
+  "name": "avengers-shield",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=24.11"},
+  "scripts": {"test": "node --test harness/*.test.ts", "shield": "node harness/cli.ts"}
+}
