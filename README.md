@@ -39,6 +39,10 @@ A missing required reviewer, failed test or unresolved high or critical security
 
 These are instructions for Codex. Actual delegation depends on the session. Other tools and manual commits can bypass instructions. The optional checks validate recorded decisions. They cannot prove a reviewer did the work.
 
+## Documentation
+
+[Start with the documentation index](docs/README.md) for installation, architecture, step-by-step source walkthroughs and integration limits.
+
 ## Local learning harness
 
 [Follow six conversations](docs/shield-walkthrough.md) to see when Fury would ask to remember a preference, investigate a repeated mistake or forget a rule. The [S.H.I.E.L.D. architecture](docs/shield-architecture.md) covers the technology choices, private storage, approvals, tests and release process. The [working CLI guide](docs/shield-usage.md) explains the first local implementation. Use Node.js 24.11 or later and start with `npm test`. The existing skills installer remains separate. The full architecture includes future features.
